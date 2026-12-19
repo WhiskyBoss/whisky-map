@@ -21,7 +21,7 @@ This is an unofficial, non-commercial project created for **educational and info
 
 ## Corrections & takedown requests
 
-Spotted an error, or are you a rights holder asking for content to be corrected or removed? Please [open an issue](https://github.com/Kavalan-Whisky/whisky-map/issues/new) (a free GitHub account is required) and include the profile or page concerned, what is wrong, and — for corrections — the correct information with a source link if possible; for takedown requests, which right you hold and which content it covers. Verified errors will be corrected and infringing content removed as promptly as possible. Issues are public, so please do not post personal information in them.
+Spotted an error, or are you a rights holder asking for content to be corrected or removed? Please [open an issue](https://github.com/WhiskyBoss/whisky-map/issues/new) (a free GitHub account is required) and include the profile or page concerned, what is wrong, and — for corrections — the correct information with a source link if possible; for takedown requests, which right you hold and which content it covers. Verified errors will be corrected and infringing content removed as promptly as possible. Issues are public, so please do not post personal information in them.
 
 ## Sources & attribution
 
