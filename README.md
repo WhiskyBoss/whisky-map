@@ -33,7 +33,7 @@ The website has no accounts, no cookies, no analytics, and no advertising or tra
 
 ## Licence
 
-The MIT licence in this repository covers this project's own code and original content only. It does not grant any rights to third-party data, text, names, or trademarks, which remain subject to their owners' rights and the source licences above.
+This project's own code and original content are © 2026 WhiskyBoss, All Rights Reserved, with AI training and text-and-data-mining prohibited (see LICENSE). That licence does not grant any rights to third-party data, text, names, or trademarks, which remain subject to their owners' rights and the source licences above.
 
 For adults of legal drinking age in their country. Educational and informational use only — please drink responsibly.
 
